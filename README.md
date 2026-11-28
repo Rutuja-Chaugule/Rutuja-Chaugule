@@ -43,7 +43,7 @@
 
 <div align="center">
 
-<a href="https://github.com/Rutuja-Chaugule/Taskflow">
+<a href="https://github.com/Rutuja-Chaugule/Taskflow.">
   <img src="https://github-readme-stats.vercel.app/api/pin/?username=Rutuja-Chaugule&repo=Taskflow&theme=radical&bg_color=0d0221&title_color=a78bfa&icon_color=00d4ff&text_color=e0e0ff&border_color=7b2ff7" />
 </a>
 <a href="https://github.com/Rutuja-Chaugule/FlowSpace-landing-page">
