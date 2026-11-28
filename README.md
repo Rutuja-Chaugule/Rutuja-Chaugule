@@ -44,22 +44,22 @@
 <div align="center">
 
 <a href="https://github.com/Rutuja-Chaugule/Taskflow.">
-  <img src="https://github-readme-stats.vercel.app/api/pin/?username=Rutuja-Chaugule&repo=Taskflow&theme=radical&bg_color=0d0221&title_color=a78bfa&icon_color=00d4ff&text_color=e0e0ff&border_color=7b2ff7" />
+  <img src="https://github-readme-stats.vercel.app/api/pin/?username=Rutuja-Chaugule&repo=Taskflow.&theme=radical&bg_color=0d0221&title_color=a78bfa&icon_color=00d4ff&text_color=e0e0ff&border_color=7b2ff7" />
 </a>
 <a href="https://github.com/Rutuja-Chaugule/FlowSpace-landing-page">
   <img src="https://github-readme-stats.vercel.app/api/pin/?username=Rutuja-Chaugule&repo=FlowSpace-landing-page&theme=radical&bg_color=0d0221&title_color=a78bfa&icon_color=00d4ff&text_color=e0e0ff&border_color=7b2ff7" />
 </a>
-<a href="https://github.com/Rutuja-Chaugule/Moodtag">
-  <img src="https://github-readme-stats.vercel.app/api/pin/?username=Rutuja-Chaugule&repo=Moodtag&theme=radical&bg_color=0d0221&title_color=a78bfa&icon_color=00d4ff&text_color=e0e0ff&border_color=7b2ff7" />
+<a href="https://github.com/Rutuja-Chaugule/MoodTag-Backend">
+  <img src="https://github-readme-stats.vercel.app/api/pin/?username=Rutuja-Chaugule&repo=MoodTag-Backend&theme=radical&bg_color=0d0221&title_color=a78bfa&icon_color=00d4ff&text_color=e0e0ff&border_color=7b2ff7" />
 </a>
 
 </div>
 
 | 🚀 Project | 📝 Description |
 |-----------|----------------|
-| **[Taskflow](https://github.com/Rutuja-Chaugule/Taskflow)** | A student space to keep track of notes, projects, tasks and GitHub in one place. |
+| **[Taskflow](https://github.com/Rutuja-Chaugule/Taskflow.)** | A student space to keep track of notes, projects, tasks and GitHub in one place. |
 | **[FlowSpace Landing Page](https://github.com/Rutuja-Chaugule/FlowSpace-landing-page)** | A sleek, responsive landing page for the FlowSpace product. |
-| **[Moodtag](https://github.com/Rutuja-Chaugule/Moodtag)** | An AI mood-detecting app that analyzes a user's texts to identify their mood. |
+| **[Moodtag](https://github.com/Rutuja-Chaugule/Moodtag-Backend)** | An AI mood-detecting app that analyzes a user's texts to identify their mood. |
 
 ---
 
