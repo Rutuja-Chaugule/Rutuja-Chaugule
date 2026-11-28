@@ -67,10 +67,9 @@
 
 <div align="center">
 
-<a href="https://linkedin.com/in/YOUR_LINKEDIN"><img src="https://img.shields.io/badge/LinkedIn-0d0221?style=for-the-badge&logo=linkedin&logoColor=00d4ff&labelColor=0d0221&color=7b2ff7" /></a>
-<a href="mailto:YOUR_EMAIL@gmail.com"><img src="https://img.shields.io/badge/Email-0d0221?style=for-the-badge&logo=gmail&logoColor=00d4ff&labelColor=0d0221&color=7b2ff7" /></a>
+<a href=www.linkedin.com/in/rutujachaugule223><img src="https://img.shields.io/badge/LinkedIn-0d0221?style=for-the-badge&logo=linkedin&logoColor=00d4ff&labelColor=0d0221&color=7b2ff7" /></a>
+<a href="mailto:rutujachaugulework@gmail.com"><img src="https://img.shields.io/badge/Email-0d0221?style=for-the-badge&logo=gmail&logoColor=00d4ff&labelColor=0d0221&color=7b2ff7" /></a>
 <a href="https://github.com/Rutuja-Chaugule"><img src="https://img.shields.io/badge/GitHub-0d0221?style=for-the-badge&logo=github&logoColor=00d4ff&labelColor=0d0221&color=7b2ff7" /></a>
-<a href="https://YOUR_PORTFOLIO.com"><img src="https://img.shields.io/badge/Portfolio-0d0221?style=for-the-badge&logo=googlechrome&logoColor=00d4ff&labelColor=0d0221&color=7b2ff7" /></a>
 
 <br/><br/>
 
