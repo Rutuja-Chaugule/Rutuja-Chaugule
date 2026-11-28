@@ -1,6 +1,6 @@
 <div align="center">
 
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:0d0221,50:7b2ff7,100:00d4ff&height=220&section=header&text=Rutuja%20Chaugule&fontSize=55&fontColor=ffffff&animation=twinkling&fontAlignY=38&desc=Full-Stack%20Developer%20%E2%80%A2%20Exploring%20the%20Digital%20Universe&descAlignY=58&descSize=18" width="100%"/>
+<img src="https://raw.githubusercontent.com/Rutuja-Chaugule/Rutuja-Chaugule/main/header.svg" width="100%" alt="Rutuja Chaugule - Galaxy Header"/>
 
 <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=22&duration=3000&pause=1000&color=A78BFA&center=true&vCenter=true&width=650&lines=%F0%9F%9A%80+Launching+clean+code+into+orbit;%F0%9F%8C%8C+Building+web+apps+across+the+stack;%F0%9F%A4%96+Teaching+apps+to+understand+moods;%E2%9C%A8+Always+learning%2C+always+exploring" alt="Typing SVG" />
 
@@ -74,6 +74,6 @@
 
 <br/><br/>
 
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:00d4ff,50:7b2ff7,100:0d0221&height=120&section=footer&animation=twinkling" width="100%"/>
+✦ ⋆ ˚ ✧ &nbsp; **Thanks for visiting my galaxy** &nbsp; ✧ ˚ ⋆ ✦
 
 </div>
