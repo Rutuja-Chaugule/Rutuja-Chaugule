@@ -12,10 +12,10 @@
 
 - 🧑‍🚀 **Name:** Rutuja Chaugule
 - 🔭 **Currently building:** Taskflow, a student workspace for notes, projects and tasks
-- 🌱 **Learning:** ADD WHAT YOU'RE LEARNING (e.g. Next.js, Docker)
-- 🤖 **Interested in:** AI-powered web apps
+- 🌱 **Learning:** MERN Stack Development.
+- 🤖 **Interested in:** AI-powered websites
 - 💬 **Ask me about:** React, Node.js, UI design, full-stack development
-- ⚡ **Fun fact:** ADD YOUR FUN FACT
+- ⚡ **Fun fact:** Copying code from AI is easy But can you understand that code is the real trick.
 
 ---
 
